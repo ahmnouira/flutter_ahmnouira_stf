@@ -1,6 +1,6 @@
-name: flutter_ahmnouira_stf
+name: ahmnouira_stf
 description: Reusable StatefulWidget contracts for common Flutter application components.
-version: 0.2.0
+version: 0.3.0
 repository: https://github.com/ahmnouira/flutter_ahmnouira_stf
 homepage: https://github.com/ahmnouira/flutter_ahmnouira_stf
 

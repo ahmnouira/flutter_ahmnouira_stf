@@ -1,5 +1,5 @@
-name: flutter_ahmnouira_stf_example
-description: Runnable example for flutter_ahmnouira_stf.
+name: ahmnouira_stf_example
+description: Runnable example for ahmnouira_stf.
 publish_to: none
 version: 1.0.0+1
 
@@ -10,7 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_ahmnouira_stf:
+  ahmnouira_stf:
     path: ..
 
 dev_dependencies:

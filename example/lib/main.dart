@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_ahmnouira_stf/flutter_ahmnouira_stf.dart';
+import 'package:ahmnouira_stf/ahmnouira_stf.dart';
 
 void main() => runApp(const ContractExampleApp());
 

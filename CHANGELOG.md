@@ -1,8 +1,12 @@
+## 0.3.0
+
+- Set the package name to `ahmnouira_stf` and add a matching public entrypoint.
+- Use the narrower Flutter widgets import in the save contract.
+
 ## 0.2.0
 
 - Added a runnable example covering the save, dropdown, password, search, and UID contracts.
 - Expanded the README with a contract reference and integration guidance.
-- Published the package under the corrected name `flutter_ahmnouira_stf` with a matching public entrypoint.
 
 ## 0.1.0
 

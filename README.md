@@ -1,6 +1,6 @@
-# flutter_ahmnouira_stf
+# ahmnouira_stf
 
-`flutter_ahmnouira_stf` provides abstract `StatefulWidget` contracts for common application components. It defines constructor properties and callback shapes, but deliberately does not impose a component design. Extend a contract and implement the UI and state that fit your app.
+`ahmnouira_stf` provides abstract `StatefulWidget` contracts for common application components. It defines constructor properties and callback shapes, but deliberately does not impose a component design. Extend a contract and implement the UI and state that fit your app.
 
 ## Contracts
 
@@ -21,14 +21,14 @@ Add the package to your Flutter app:
 
 ```yaml
 dependencies:
-  flutter_ahmnouira_stf: ^0.2.0
+  ahmnouira_stf: ^0.3.0
 ```
 
 Import the public API and Flutter widgets:
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:flutter_ahmnouira_stf/flutter_ahmnouira_stf.dart';
+import 'package:ahmnouira_stf/ahmnouira_stf.dart';
 ```
 
 ## Implementing a contract
