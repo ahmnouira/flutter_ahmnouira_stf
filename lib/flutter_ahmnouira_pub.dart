@@ -1,11 +1,7 @@
-/// Reusable StatefulWidget contracts for common application components.
+/// Backward-compatible entrypoint retained for the earlier package name.
 ///
-/// Subclass the contracts in this library to provide your own widget UI and
-/// state implementation.
+/// New code should import `flutter_ahmnouira_stf.dart` from the
+/// `flutter_ahmnouira_stf` package.
 library;
 
-export 'src/app_dropdown_stf.dart';
-export 'src/app_password_field_stf.dart';
-export 'src/app_save_sft.dart';
-export 'src/app_search_stf.dart';
-export 'src/app_uid_sft.dart';
+export 'flutter_ahmnouira_stf.dart';
