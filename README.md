@@ -21,7 +21,7 @@ Add the package to your Flutter app:
 
 ```yaml
 dependencies:
-  ahmnouira_stf: ^0.3.0
+  ahmnouira_stf: ^0.3.1
 ```
 
 Import the public API and Flutter widgets:

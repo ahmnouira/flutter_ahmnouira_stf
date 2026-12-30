@@ -1,3 +1,7 @@
+## 0.3.1
+
+- Maintenance release; no API changes.
+
 ## 0.3.0
 
 - Set the package name to `ahmnouira_stf` and add a matching public entrypoint.
