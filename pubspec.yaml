@@ -1,7 +1,8 @@
 name: flutter_ahmnouira_pub
-description: "Flutter template for my library."
-version: 0.0.1
-homepage:
+description: Reusable StatefulWidget contracts for common Flutter application components.
+version: 0.1.0
+repository: https://github.com/ahmnouira/flutter_ahmnouira_stf
+homepage: https://github.com/ahmnouira/flutter_ahmnouira_stf
 
 environment:
   sdk: ^3.13.7

@@ -1,39 +1,54 @@
-<!--
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
+# flutter_ahmnouira_pub
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages).
-
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages).
--->
-
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+A small set of reusable `StatefulWidget` contracts for application components. The package provides typed constructor properties for save actions, dropdowns, password fields, search state, and user IDs. It intentionally does not prescribe a visual design; implement each contract with the UI that fits your application.
 
 ## Features
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+- Shared `AppStf` base class
+- Contracts for save, dropdown, password-field, search, and UID widgets
+- Public exports through one package entrypoint
+- No dependencies beyond Flutter
 
 ## Getting started
 
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
+Add the package to your dependencies:
+
+```yaml
+dependencies:
+  flutter_ahmnouira_pub: ^0.1.0
+```
+
+Import its public API:
+
+```dart
+import 'package:flutter_ahmnouira_pub/flutter_ahmnouira_pub.dart';
+```
 
 ## Usage
 
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder.
+These classes are abstract contracts, so your app supplies the concrete widget and state. For example:
 
 ```dart
-const like = 'sample';
+class SaveButton extends AppSaveSft {
+  const SaveButton({super.key, required super.onSave});
+
+  @override
+  State<SaveButton> createState() => _SaveButtonState();
+}
+
+class _SaveButtonState extends State<SaveButton> {
+  @override
+  Widget build(BuildContext context) {
+    return FilledButton(
+      onPressed: widget.onSave,
+      child: const Text('Save'),
+    );
+  }
+}
 ```
+
+Import `package:flutter/material.dart` in your app for `State`, `BuildContext`, and Material widgets. The other contracts follow the same pattern: extend the relevant abstract class and implement your own `createState` and `build` methods.
 
 ## Additional information
 
-TODO: Tell users more about the package: where to find more information, how to
-contribute to the package, how to file issues, what response they can expect
-from the package authors, and more.
+This package is distributed under the MIT license. Contributions and bug reports are welcome through the project issue tracker.
